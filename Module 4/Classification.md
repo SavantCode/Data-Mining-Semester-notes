@@ -1,7 +1,3 @@
-Here is a **clear, structured, exam-ready answer**:
-
----
-
 # **Classification in Data Mining**
 
 ## **Introduction**
